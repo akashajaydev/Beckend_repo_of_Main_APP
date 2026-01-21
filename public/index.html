@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Home Page</title>
+		<style>
+			.message {
+				font-weight: bold;
+				color: green;
+			}
+		</style>
+		<script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+		<script>
+			const firebaseConfig = {
+				apiKey: 'AIzaSyAPrlQ1P4B7AfENkmGQ7HASKuzhRkpLqrc',
+				authDomain: 'temp-freelancer.firebaseapp.com',
+				projectId: 'temp-freelancer',
+				storageBucket: 'temp-freelancer.appspot.com',
+				messagingSenderId: '651898225217',
+				appId: '1:651898225217:web:99e55d642054ef89587cc0',
+			}
+		</script>
+	</head>
+	<body>
+		<div id="app">
+			<h1>Home Page</h1>
+
+			<p v-if="message" class="message">Message received: {{message}}</p>
+
+			<div>
+				<p><button @click="sendNotification">Send Notification</button></p>
+			</div>
+		</div>
+
+		<script type="module">
+			import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js'
+			import {
+				getMessaging,
+				onMessage,
+				getToken,
+			} from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-messaging.js'
+
+			const { createApp, ref, onMounted } = Vue
+
+			const message = ref()
+			let messaging
+
+			createApp({
+				setup() {
+					onMounted(async () => {
+						const app = initializeApp(firebaseConfig)
+						messaging = getMessaging(app)
+						fetchToken()
+
+						onMessage(messaging, (payload) => {
+							message.value = payload
+							console.log('Message received:', payload)
+							if ('Notification' in window) {
+								Notification.requestPermission().then((permission) => {
+									if (permission === 'granted') {
+										const notification = new Notification(payload.data.title, {
+											body: payload.data.body
+										})
+										notification.onclick = function () {
+											alert('Notification clicked!')
+										}
+									}
+								})
+							}
+						})
+					})
+
+					async function fetchToken() {
+						const token = await getToken(messaging, {
+							vapidKey: 'BFfNXQ1qDuhlm3aBjkEF09kE4XFFMGTWrJwBvziOLlqniL9F2soWh1IrqcUb5pG77JvTKdeb4F6yYBmUG-pRMOc',
+						})
+						message.value = token
+					}
+
+					async function sendNotification() {
+						await fetchToken()
+						if (!message.value) {
+							return
+						}
+						await fetch('/api/misc/send-notification', {
+							method: 'POST',
+							headers: {
+								'content-type': 'application/json',
+							},
+							body: JSON.stringify({
+								fcmToken: message.value,
+							}),
+						})
+					}
+
+					return { message, sendNotification }
+				},
+			}).mount('#app')
+		</script>
+	</body>
+</html>

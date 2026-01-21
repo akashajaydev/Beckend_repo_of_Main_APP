@@ -1,0 +1,1345 @@
+{
+    "client": "Thunder Client",
+    "collectionName": "Xtraszone",
+    "dateExported": "2024-05-19T11:25:16.814Z",
+    "version": "1.1",
+    "folders": [
+        {
+            "_id": "d4bad401-6a2f-4958-9fa7-f650e06ffec7",
+            "name": "Auth",
+            "containerId": "",
+            "created": "2024-05-09T05:39:25.016Z",
+            "sortNum": 20000
+        },
+        {
+            "_id": "f3ff75ba-2c8e-4ca9-a8c5-7e137165c590",
+            "name": "Admin",
+            "containerId": "d4bad401-6a2f-4958-9fa7-f650e06ffec7",
+            "created": "2024-05-09T06:58:17.732Z",
+            "sortNum": 30000
+        },
+        {
+            "_id": "a624ddb0-87bd-44ed-b706-9291ff21f640",
+            "name": "Admin",
+            "containerId": "",
+            "created": "2024-05-09T06:58:24.386Z",
+            "sortNum": 40000
+        },
+        {
+            "_id": "ec54295c-d6fd-4320-9074-1bd7a6ec7a20",
+            "name": "Courses",
+            "containerId": "",
+            "created": "2024-05-10T08:34:24.580Z",
+            "sortNum": 50000
+        },
+        {
+            "_id": "08b8941b-e7d3-4966-94e9-f4af891173f6",
+            "name": "Admin",
+            "containerId": "ec54295c-d6fd-4320-9074-1bd7a6ec7a20",
+            "created": "2024-05-10T08:34:30.025Z",
+            "sortNum": 60000
+        },
+        {
+            "_id": "f3e4995a-835d-441e-9731-e97bb5eec3eb",
+            "name": "Admin",
+            "containerId": "b7cc0dc2-eb5c-46d2-8e42-c9b17b65b474",
+            "created": "2024-05-14T17:17:45.735Z",
+            "sortNum": 60000
+        },
+        {
+            "_id": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "Admin",
+            "containerId": "27f9a372-f744-49f7-a1a0-4b59516bf62b",
+            "created": "2024-05-14T17:17:52.374Z",
+            "sortNum": 60000
+        },
+        {
+            "_id": "dd8416d2-acb4-4238-b891-6359cf4b2381",
+            "name": "Admin",
+            "containerId": "66de1b8e-9698-4bde-96bc-93acf099ca76",
+            "created": "2024-05-15T15:02:30.449Z",
+            "sortNum": 60000
+        },
+        {
+            "_id": "349464e7-9f1d-4e43-8496-e7e8a5fcf1df",
+            "name": "Feedbacks",
+            "containerId": "",
+            "created": "2024-05-10T16:48:47.583Z",
+            "sortNum": 70000
+        },
+        {
+            "_id": "b7cc0dc2-eb5c-46d2-8e42-c9b17b65b474",
+            "name": "Sections",
+            "containerId": "ec54295c-d6fd-4320-9074-1bd7a6ec7a20",
+            "created": "2024-05-14T17:17:45.734Z",
+            "sortNum": 70000
+        },
+        {
+            "_id": "1257e4f1-dd4c-4862-a123-8d97f2f876e7",
+            "name": "Admin",
+            "containerId": "349464e7-9f1d-4e43-8496-e7e8a5fcf1df",
+            "created": "2024-05-10T16:48:52.418Z",
+            "sortNum": 80000
+        },
+        {
+            "_id": "27f9a372-f744-49f7-a1a0-4b59516bf62b",
+            "name": "Lectures",
+            "containerId": "ec54295c-d6fd-4320-9074-1bd7a6ec7a20",
+            "created": "2024-05-14T17:17:52.373Z",
+            "sortNum": 80000
+        },
+        {
+            "_id": "66de1b8e-9698-4bde-96bc-93acf099ca76",
+            "name": "Coupons",
+            "containerId": "",
+            "created": "2024-05-15T15:02:30.448Z",
+            "sortNum": 80000
+        },
+        {
+            "_id": "4bd46003-fb6a-4b5a-97e5-0da7f54ead86",
+            "name": "Users",
+            "containerId": "",
+            "created": "2024-05-17T04:25:37.868Z",
+            "sortNum": 90000
+        },
+        {
+            "_id": "0146fd28-e081-4331-9c01-8b47d49e7103",
+            "name": "Orders",
+            "containerId": "",
+            "created": "2024-05-19T04:12:15.656Z",
+            "sortNum": 100000
+        },
+        {
+            "_id": "a625c715-638f-4ab9-bab2-c0488818344c",
+            "name": "Admin",
+            "containerId": "0146fd28-e081-4331-9c01-8b47d49e7103",
+            "created": "2024-05-19T04:12:21.173Z",
+            "sortNum": 110000
+        },
+        {
+            "_id": "fc5a4143-5cac-459c-822d-179cd0a0ca13",
+            "name": "Enrollments",
+            "containerId": "",
+            "created": "2024-05-19T07:12:10.998Z",
+            "sortNum": 110000
+        },
+        {
+            "_id": "bb7f95b1-01ff-4428-add6-e8f88e861a7f",
+            "name": "Admin",
+            "containerId": "fc5a4143-5cac-459c-822d-179cd0a0ca13",
+            "created": "2024-05-19T07:12:10.999Z",
+            "sortNum": 110000
+        },
+        {
+            "_id": "ba926215-62bf-47d6-9018-7cefbc2b2ed3",
+            "name": "Admin",
+            "containerId": "4bd46003-fb6a-4b5a-97e5-0da7f54ead86",
+            "created": "2024-05-19T11:14:48.180Z",
+            "sortNum": 120000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "3af7e6b9-6489-4443-87fe-dc67936c3186",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "f3ff75ba-2c8e-4ca9-a8c5-7e137165c590",
+            "name": "/login",
+            "url": "{{local}}/admin/auth/login",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2024-05-09T05:39:51.617Z",
+            "modified": "2024-05-17T05:02:33.175Z",
+            "headers": [
+                {
+                    "name": "Accept",
+                    "value": "*/*",
+                    "isDisabled": true
+                },
+                {
+                    "name": "User-Agent",
+                    "value": "Thunder Client (https://www.thunderclient.com)",
+                    "isDisabled": true
+                }
+            ],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"email\": \"xtraszone@gmail.com\",\n  \"password\": \"abc\"\n}",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "b968b7fe-ccb6-4ccf-aa4d-546d1d280469",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "ba926215-62bf-47d6-9018-7cefbc2b2ed3",
+            "name": "/",
+            "url": "{{local}}/admin/users",
+            "method": "GET",
+            "sortNum": 10000,
+            "created": "2024-05-19T11:15:01.934Z",
+            "modified": "2024-05-19T11:17:01.615Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                },
+                {
+                    "name": "page",
+                    "value": "2",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "44e20df2-ce0d-4793-8dba-ffb2716b76f3",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "a624ddb0-87bd-44ed-b706-9291ff21f640",
+            "name": "/profile",
+            "url": "{{local}}/admin/profile",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2024-05-09T06:58:43.163Z",
+            "modified": "2024-05-09T06:59:01.309Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "250108c0-90a5-4b1b-a024-dd2066700135",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "ba926215-62bf-47d6-9018-7cefbc2b2ed3",
+            "name": "/:id",
+            "url": "{{local}}/admin/users/aman.kumar",
+            "method": "GET",
+            "sortNum": 20000,
+            "created": "2024-05-19T11:17:13.888Z",
+            "modified": "2024-05-19T11:17:32.176Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "f9baa373-6b3b-4bbc-9fbc-d115b919414c",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "08b8941b-e7d3-4966-94e9-f4af891173f6",
+            "name": "/",
+            "url": "{{local}}/admin/courses",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-05-10T08:35:12.219Z",
+            "modified": "2024-05-17T07:37:02.347Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"_id\": \"css-course\",\n  \"title\": \"CSS Course\",\n  \"subtitle\": \"HTML5 with Emmet\",\n  \"description\": \"Welcome to the HTML5 Course\",\n  \"price\": 20,\n  \"keywords\": [\"HTML\", \"HTML5\"]\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "26a9e7d1-4acf-4430-b1e0-bbfd30ccb018",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "dd8416d2-acb4-4238-b891-6359cf4b2381",
+            "name": "/",
+            "url": "{{local}}/admin/coupons",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2024-05-15T15:02:30.448Z",
+            "modified": "2024-05-16T08:32:32.042Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"_id\": \"SALE40\",\n  \"discountType\": \"fixed\",\n  \"discount\": 40,\n  \"limit\": 20,\n  \"_maxDiscount\": 100,\n  \"minimumPurchase\": 100,\n  \"comments\": \"Purchase a minimum of $100 and get flat $40 OFF\",\n  \"expiry\": \"2024-12-31T18:00:00+05:30\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "098a904a-7cbe-4d25-8a37-8043b46dadf1",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "ba926215-62bf-47d6-9018-7cefbc2b2ed3",
+            "name": "/:id",
+            "url": "{{local}}/admin/users/aman.kumar",
+            "method": "PATCH",
+            "sortNum": 30000,
+            "created": "2024-05-19T11:17:35.928Z",
+            "modified": "2024-05-19T11:24:52.544Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"_disabledTill\": \"2024-07-23\",\n  \"disabledTill\": null,\n  \"terminated\": false\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "ffe9bd02-9f3c-49d2-bb87-0327a14c8c01",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "08b8941b-e7d3-4966-94e9-f4af891173f6",
+            "name": "/",
+            "url": "{{local}}/admin/courses?page=1&search=html",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2024-05-10T08:38:59.890Z",
+            "modified": "2024-05-17T07:36:02.266Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                },
+                {
+                    "name": "page",
+                    "value": "1",
+                    "isPath": false
+                },
+                {
+                    "name": "search",
+                    "value": "html",
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "6a0c49c0-fb20-4327-a630-573c2b8f6f27",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "349464e7-9f1d-4e43-8496-e7e8a5fcf1df",
+            "name": "/",
+            "url": "{{local}}/feedbacks",
+            "method": "POST",
+            "sortNum": 40000,
+            "created": "2024-05-10T16:48:59.520Z",
+            "modified": "2024-05-10T16:52:03.044Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"name\": \"Kiyara Sen\",\n  \"email\": \"kiyara@example.com\",\n  \"feedback\": \"Hey, My payment is stuck. Please look at it with high priority. Thanks\"\n}",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "e3702156-5baa-4e7e-bac5-0325a44d5f91",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "dd8416d2-acb4-4238-b891-6359cf4b2381",
+            "name": "/",
+            "url": "{{local}}/admin/coupons",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2024-05-15T15:02:30.450Z",
+            "modified": "2024-05-15T15:11:45.363Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "b9dc0e4c-4d8c-4f07-bace-ef8205dbb3c9",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "08b8941b-e7d3-4966-94e9-f4af891173f6",
+            "name": "/:id",
+            "url": "{{local}}/admin/courses/{{courseId}}",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2024-05-10T08:40:28.610Z",
+            "modified": "2024-05-12T15:19:55.827Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "6c5e8801-4cb6-4c94-baa3-ae7132e89b86",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "1257e4f1-dd4c-4862-a123-8d97f2f876e7",
+            "name": "/",
+            "url": "{{local}}/admin/feedbacks?limit=2",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2024-05-10T16:52:26.149Z",
+            "modified": "2024-05-10T16:53:35.271Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "2",
+                    "isPath": false
+                },
+                {
+                    "name": "page",
+                    "value": "2",
+                    "isDisabled": true,
+                    "isPath": false
+                },
+                {
+                    "name": "search",
+                    "value": "kiyara",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "f8429aac-f824-4d76-9256-ddbaad7d70e5",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "dd8416d2-acb4-4238-b891-6359cf4b2381",
+            "name": "/:id",
+            "url": "{{local}}/admin/coupons/TEST20",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2024-05-15T15:02:30.451Z",
+            "modified": "2024-05-16T16:20:50.675Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "2e9fcabf-edae-4e26-9a0a-b8513b144e62",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "08b8941b-e7d3-4966-94e9-f4af891173f6",
+            "name": "/:id",
+            "url": "{{local}}/admin/courses/{{courseId}}",
+            "method": "PATCH",
+            "sortNum": 60000,
+            "created": "2024-05-10T08:41:13.258Z",
+            "modified": "2024-05-17T07:50:27.074Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"_title\": \"HTML5 Pro: Learn HTML with Emmet Essentials\",\n  \"_subtitle\": \"Become A HTML5 Pro developer with the essentials of Emment basics to boost your productivity\",\n  \"_description\": \"Welcome to the HTML5 Course\",\n  \"_price\": 21,\n  \"_keywords\": [\"HTML\", \"HTML5\"],\n  \"published\": true\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "acffe848-a3d0-416c-9a9a-a5152d6d9a25",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "1257e4f1-dd4c-4862-a123-8d97f2f876e7",
+            "name": "/:id",
+            "url": "{{local}}/admin/feedbacks/663e50b38b31d51eb97987fd",
+            "method": "PATCH",
+            "sortNum": 60000,
+            "created": "2024-05-10T16:53:51.465Z",
+            "modified": "2024-05-10T16:54:44.899Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"status\": \"resolved\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "53b44c28-b731-4d56-8955-2d88cc35943b",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "dd8416d2-acb4-4238-b891-6359cf4b2381",
+            "name": "/:id",
+            "url": "{{local}}/admin/coupons/RAJ70",
+            "method": "PATCH",
+            "sortNum": 60000,
+            "created": "2024-05-15T15:02:30.452Z",
+            "modified": "2024-05-16T19:13:29.587Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"limit\": 100,\n  \"maxDiscount\": 100,\n  \"minimumPurchase\": 30,\n  \"comments\": \"100% off for first 100 users when minimum purchase of $30\",\n  \"expiry\": \"2024-12-31T18:00:00+05:30\",\n\t\"active\": false\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "19a01dc3-2127-4fd3-8628-5b401f694296",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "08b8941b-e7d3-4966-94e9-f4af891173f6",
+            "name": "/:id/image",
+            "url": "{{local}}/admin/courses/{{courseId}}/image",
+            "method": "PUT",
+            "sortNum": 65000,
+            "created": "2024-05-10T11:58:44.288Z",
+            "modified": "2024-05-12T15:20:06.216Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [],
+                "files": [
+                    {
+                        "name": "image",
+                        "value": "c:\\Users\\ritur\\Pictures\\nature.jpg"
+                    }
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "bd421589-c33e-4019-b479-38d5b3b8ba24",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "08b8941b-e7d3-4966-94e9-f4af891173f6",
+            "name": "/:id",
+            "url": "{{local}}/admin/courses/{{courseId}}",
+            "method": "DELETE",
+            "sortNum": 70000,
+            "created": "2024-05-10T08:48:20.633Z",
+            "modified": "2024-05-12T15:20:17.705Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "91397552-b22a-4518-a4ef-5d3b074c4b51",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "dd8416d2-acb4-4238-b891-6359cf4b2381",
+            "name": "/:id",
+            "url": "{{local}}/admin/coupons/FULL_FREE",
+            "method": "DELETE",
+            "sortNum": 70000,
+            "created": "2024-05-15T15:02:30.454Z",
+            "modified": "2024-05-16T07:18:28.733Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "5b308c8c-05ed-483e-96d6-7826f0722a3d",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "f3e4995a-835d-441e-9731-e97bb5eec3eb",
+            "name": "/:id/sections",
+            "url": "{{local}}/admin/courses/{{courseId}}/sections",
+            "method": "POST",
+            "sortNum": 75000,
+            "created": "2024-05-14T17:17:45.742Z",
+            "modified": "2024-05-17T07:39:24.951Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"_id\": \"html-forms-3\",\n  \"title\": \"HTML Forms 2\",\n  \"description\": \"Here we will learn more about Forms in HTML\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "0063cda1-33f4-4961-98b4-cacd1a5deace",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "f3e4995a-835d-441e-9731-e97bb5eec3eb",
+            "name": "/:id/:sectionId",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}",
+            "method": "PATCH",
+            "sortNum": 77500,
+            "created": "2024-05-14T17:23:59.119Z",
+            "modified": "2024-05-14T17:29:31.773Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"title\": \"HTML Forms\",\n  \"description\": \"Here we will learn the Forms in HTML\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "cb17862a-e597-4249-bed5-5a4e411ed8b2",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "f3e4995a-835d-441e-9731-e97bb5eec3eb",
+            "name": "/:id/:sectionId/reposition",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/reposition",
+            "method": "PATCH",
+            "sortNum": 78750,
+            "created": "2024-05-14T19:05:29.535Z",
+            "modified": "2024-05-17T07:39:15.257Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"position\": \"up\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "7d774a9b-257b-4832-9c85-768e163d4a3f",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "f3e4995a-835d-441e-9731-e97bb5eec3eb",
+            "name": "/:id/:sectionId",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}",
+            "method": "DELETE",
+            "sortNum": 80000,
+            "created": "2024-05-14T17:17:45.743Z",
+            "modified": "2024-05-14T17:29:43.509Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "0bb0af77-8733-4450-b97e-5247cd33ef5e",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "/:id/:sectionId/lectures",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/lectures",
+            "method": "POST",
+            "sortNum": 85000,
+            "created": "2024-05-14T17:17:52.383Z",
+            "modified": "2024-05-17T07:47:06.699Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"_id\": \"form-textarea-2\",\n  \"title\": \"HTML Form TextArea\",\n  \"description\": \"In this lecture, we will cover the basics of textarea\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "5a907243-29e3-4d75-af2a-b6d0b85233c7",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "/:id/:sectionId/:lectureId",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/{{lectureId}}",
+            "method": "PATCH",
+            "sortNum": 87500,
+            "created": "2024-05-14T17:17:52.384Z",
+            "modified": "2024-05-16T04:38:26.598Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"title\": \"HTML Form Inputs\",\n  \"description\": \"In this lecture, we will cover the basic inputs\",\n  \"preview\": true\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "f74a59ae-8b1d-4c4c-abda-64b0652b6e1f",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "/:id/:sectionId/:lectureId/reposition",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/{{lectureId}}/reposition",
+            "method": "PATCH",
+            "sortNum": 88750,
+            "created": "2024-05-14T19:10:26.950Z",
+            "modified": "2024-05-17T07:46:29.066Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"position\": \"up\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "8d2303e7-494a-414e-9b69-2f977046dc23",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "/:id/:sectionId/:lectureId/video",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/{{lectureId}}/video",
+            "method": "PUT",
+            "sortNum": 89062.5,
+            "created": "2024-05-14T17:17:52.378Z",
+            "modified": "2024-05-17T07:46:41.664Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [],
+                "files": [
+                    {
+                        "name": "video",
+                        "value": "c:\\Users\\ritur\\Videos\\2024-04-06 11-29-37.mp4"
+                    }
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "8bf0ab59-ccaa-4bba-b83c-c9e022ecec2d",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "/:id/:sectionId/:lectureId/files",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/{{lectureId}}/files",
+            "method": "PUT",
+            "sortNum": 89375,
+            "created": "2024-05-14T17:17:52.379Z",
+            "modified": "2024-05-14T17:31:23.225Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [],
+                "files": [
+                    {
+                        "name": "resource",
+                        "value": "c:\\Users\\ritur\\Downloads\\ATS Updated APIs 1.zip"
+                    }
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "1bd91322-0510-45d8-9108-9ba6adf4be35",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "/:id/:sectionId/:lectureId",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/{{lectureId}}",
+            "method": "DELETE",
+            "sortNum": 90000,
+            "created": "2024-05-14T17:17:52.385Z",
+            "modified": "2024-05-14T17:31:58.812Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "97b960ba-6c0b-4c84-a8a0-64dbdaf59490",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "59465ee4-17ac-4f3a-9283-364ae4ead9a9",
+            "name": "/:id/:sectionId/:lectureId/files",
+            "url": "{{local}}/admin/courses/{{courseId}}/{{sectionId}}/{{lectureId}}/files",
+            "method": "DELETE",
+            "sortNum": 100000,
+            "created": "2024-05-14T17:17:52.386Z",
+            "modified": "2024-05-17T07:47:27.412Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"resource\": \"https://xtraszone.s3.ap-south-1.amazonaws.com/courses/css-course/html-forms/form-inputs/1715932017368-06728184764232004-ATS Updated APIs 1.zip\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "7301c734-7dcb-4f1b-833f-085cad791d31",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "4bd46003-fb6a-4b5a-97e5-0da7f54ead86",
+            "name": "/",
+            "url": "{{local}}/users",
+            "method": "POST",
+            "sortNum": 110000,
+            "created": "2024-05-17T04:26:12.082Z",
+            "modified": "2024-05-19T06:42:35.504Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"username\": \"rigixab650\",\n  \"email\": \"rigixab650@cgbird.com\",\n  \"age\": 28,\n  \"password\": \"123\",\n  \"name\": \"Rigixa\"\n}",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "94e41b7b-5ba2-4933-a5b5-6993b6a69feb",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "d4bad401-6a2f-4958-9fa7-f650e06ffec7",
+            "name": "/login",
+            "url": "{{local}}/auth/login",
+            "method": "POST",
+            "sortNum": 120000,
+            "created": "2024-05-17T04:28:02.472Z",
+            "modified": "2024-05-19T06:42:47.166Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"user\": \"rigixab650\",\n  \"password\": \"123\"\n}",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "8cf4f072-8ddb-42cf-94bc-fd589537f64d",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "4bd46003-fb6a-4b5a-97e5-0da7f54ead86",
+            "name": "/",
+            "url": "{{local}}/users",
+            "method": "GET",
+            "sortNum": 120000,
+            "created": "2024-05-17T04:44:23.639Z",
+            "modified": "2024-05-17T04:44:41.783Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "ae1ff651-61bf-49e5-97d6-ad66d074f815",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "d4bad401-6a2f-4958-9fa7-f650e06ffec7",
+            "name": "/send-reset-otp",
+            "url": "{{local}}/auth/send-reset-otp",
+            "method": "POST",
+            "sortNum": 125000,
+            "created": "2024-05-17T04:36:04.591Z",
+            "modified": "2024-05-17T04:38:52.779Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"user\": \"riturajshakti@gmail.com\"\n}",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "d2d4b0f2-c4cc-492c-b4f8-88863937084f",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "d4bad401-6a2f-4958-9fa7-f650e06ffec7",
+            "name": "/check-reset-otp",
+            "url": "{{local}}/auth/check-reset-otp",
+            "method": "POST",
+            "sortNum": 130000,
+            "created": "2024-05-17T04:35:50.536Z",
+            "modified": "2024-05-17T04:41:52.904Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"user\": \"riturajshakti@gmail.com\",\n  \"otp\": \"123456\"\n}",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "6ef9d691-2202-4a1f-aa2b-82444631c275",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "4bd46003-fb6a-4b5a-97e5-0da7f54ead86",
+            "name": "/",
+            "url": "{{local}}/users",
+            "method": "PATCH",
+            "sortNum": 130000,
+            "created": "2024-05-17T04:45:32.862Z",
+            "modified": "2024-05-17T04:49:19.735Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"email\": \"riturajshakti@gmail.com\",\n  \"age\": 29,\n  \"password\": \"123\",\n  \"name\": \"Rituraj Shakti\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "84a77461-86f9-4d02-834c-f48650c08383",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "66de1b8e-9698-4bde-96bc-93acf099ca76",
+            "name": "/:id",
+            "url": "{{local}}/coupons/ADITYA90",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2024-05-17T04:55:54.140Z",
+            "modified": "2024-05-19T06:25:08.416Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "21d91196-b152-459e-a876-236049282eed",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "4bd46003-fb6a-4b5a-97e5-0da7f54ead86",
+            "name": "/photo",
+            "url": "{{local}}/users/photo",
+            "method": "PUT",
+            "sortNum": 140000,
+            "created": "2024-05-17T04:50:48.302Z",
+            "modified": "2024-05-17T04:51:25.341Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "formdata",
+                "raw": "",
+                "form": [],
+                "files": [
+                    {
+                        "name": "photo",
+                        "value": "c:\\Users\\ritur\\Pictures\\nature.jpg"
+                    }
+                ]
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "0d10582b-88ef-4ed5-934d-cdb9367c3a46",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "ec54295c-d6fd-4320-9074-1bd7a6ec7a20",
+            "name": "/:id",
+            "url": "{{local}}/courses/{{courseId}}",
+            "method": "GET",
+            "sortNum": 140000,
+            "created": "2024-05-17T06:55:56.187Z",
+            "modified": "2024-05-17T06:56:18.852Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "25469340-71f7-483f-824f-b997f13187fa",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "d4bad401-6a2f-4958-9fa7-f650e06ffec7",
+            "name": "/reset-password",
+            "url": "{{local}}/auth/reset-password",
+            "method": "POST",
+            "sortNum": 150000,
+            "created": "2024-05-17T04:36:06.528Z",
+            "modified": "2024-05-17T04:42:12.354Z",
+            "headers": [],
+            "params": [],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"user\": \"riturajshakti@gmail.com\",\n  \"otp\": \"123456\",\n  \"password\": \"123\"\n}",
+                "form": []
+            },
+            "tests": []
+        },
+        {
+            "_id": "8e4444c3-2190-4ac5-80f9-a175f7315b96",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "4bd46003-fb6a-4b5a-97e5-0da7f54ead86",
+            "name": "/photo",
+            "url": "{{local}}/users/photo",
+            "method": "DELETE",
+            "sortNum": 150000,
+            "created": "2024-05-17T04:51:39.238Z",
+            "modified": "2024-05-17T04:52:50.137Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "6dc94d18-169b-4874-b1a0-311ec7ffc449",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "ec54295c-d6fd-4320-9074-1bd7a6ec7a20",
+            "name": "/",
+            "url": "{{local}}/courses?limit=100&page=1",
+            "method": "GET",
+            "sortNum": 150000,
+            "created": "2024-05-17T06:57:23.671Z",
+            "modified": "2024-05-19T07:27:56.427Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "100",
+                    "isPath": false
+                },
+                {
+                    "name": "page",
+                    "value": "1",
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "75646fbd-c052-4af4-b48f-5ecca26c32e7",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "0146fd28-e081-4331-9c01-8b47d49e7103",
+            "name": "/",
+            "url": "{{local}}/orders?page=1",
+            "method": "GET",
+            "sortNum": 160000,
+            "created": "2024-05-19T04:12:33.119Z",
+            "modified": "2024-05-19T04:16:00.841Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                },
+                {
+                    "name": "page",
+                    "value": "1",
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "1a1df20c-7f23-495f-b658-bd7d41608566",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "fc5a4143-5cac-459c-822d-179cd0a0ca13",
+            "name": "/",
+            "url": "{{local}}/enrollments",
+            "method": "GET",
+            "sortNum": 160000,
+            "created": "2024-05-19T07:12:10.998Z",
+            "modified": "2024-05-19T07:12:26.894Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                },
+                {
+                    "name": "page",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "8178e906-88af-4bc3-843f-a99a540c4721",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "0146fd28-e081-4331-9c01-8b47d49e7103",
+            "name": "/:id",
+            "url": "{{local}}/orders/664997b6924d1424701fd58a",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2024-05-19T04:16:54.363Z",
+            "modified": "2024-05-19T06:11:26.898Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "609854d5-816d-449d-a076-a4664abf924e",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "a625c715-638f-4ab9-bab2-c0488818344c",
+            "name": "/",
+            "url": "{{local}}/admin/orders",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2024-05-19T07:01:33.101Z",
+            "modified": "2024-05-19T07:02:00.596Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "f11c4791-fff0-4cc9-870a-f9f4e621f0fa",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "fc5a4143-5cac-459c-822d-179cd0a0ca13",
+            "name": "/:courseId",
+            "url": "{{local}}/enrollments/css-course",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2024-05-19T07:12:10.999Z",
+            "modified": "2024-05-19T07:12:56.329Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "685cea13-d701-4808-a25d-77208e686e06",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "bb7f95b1-01ff-4428-add6-e8f88e861a7f",
+            "name": "/",
+            "url": "{{local}}/admin/enrollments?page=1",
+            "method": "GET",
+            "sortNum": 170000,
+            "created": "2024-05-19T07:12:11.002Z",
+            "modified": "2024-05-19T07:13:33.423Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                },
+                {
+                    "name": "page",
+                    "value": "1",
+                    "isPath": false
+                }
+            ],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "f5c526fe-d360-4eae-a6d0-70dd3f5d6915",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "0146fd28-e081-4331-9c01-8b47d49e7103",
+            "name": "/verify-coupon",
+            "url": "{{local}}/orders/verify-coupon",
+            "method": "POST",
+            "sortNum": 180000,
+            "created": "2024-05-19T04:18:44.090Z",
+            "modified": "2024-05-19T04:32:32.286Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"courses\": [\"html-course\", \"css-course\"],\n  \"coupon\": \"ADITYA90\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "5c0ee9d6-79ad-4737-899b-42f9a6571209",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "a625c715-638f-4ab9-bab2-c0488818344c",
+            "name": "/:id",
+            "url": "{{local}}/admin/orders/6649a36a388f5a10627b9d53",
+            "method": "GET",
+            "sortNum": 180000,
+            "created": "2024-05-19T07:02:31.982Z",
+            "modified": "2024-05-19T07:02:40.066Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "e2771f54-73cb-4a04-bde4-6029d6905b74",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "bb7f95b1-01ff-4428-add6-e8f88e861a7f",
+            "name": "/:id",
+            "url": "{{local}}/admin/enrollments/66499a8857f2d9676e50783c",
+            "method": "GET",
+            "sortNum": 180000,
+            "created": "2024-05-19T07:12:11.003Z",
+            "modified": "2024-05-19T07:13:51.352Z",
+            "headers": [],
+            "params": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{admin-token}}"
+            },
+            "tests": []
+        },
+        {
+            "_id": "c13721d7-d207-4de8-bea6-89151468f584",
+            "colId": "b764954c-0a4b-4f37-b572-348d68052655",
+            "containerId": "0146fd28-e081-4331-9c01-8b47d49e7103",
+            "name": "/",
+            "url": "{{local}}/orders",
+            "method": "POST",
+            "sortNum": 190000,
+            "created": "2024-05-19T04:32:57.548Z",
+            "modified": "2024-05-19T06:59:56.254Z",
+            "headers": [],
+            "params": [
+                {
+                    "name": "limit",
+                    "value": "1",
+                    "isDisabled": true,
+                    "isPath": false
+                }
+            ],
+            "body": {
+                "type": "json",
+                "raw": "{\n  \"courses\": [\"html-course\"],\n  \"_coupon\": \"TEST20\"\n}",
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "{{token}}"
+            },
+            "tests": []
+        }
+    ]
+}

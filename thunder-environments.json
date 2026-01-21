@@ -1,0 +1,36 @@
+{
+    "client": "Thunder Client",
+    "environmentName": "Xtraszone",
+    "dateExported": "2024-05-17T06:59:54.533Z",
+    "version": "1.0",
+    "variables": [
+        {
+            "name": "local",
+            "value": "http://localhost:5000/api"
+        },
+        {
+            "name": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiJyaXR1cmFqc2hha3RpIiwiZW1haWwiOiJyaXR1cmFqc2hha3RpQGdtYWlsLmNvbSIsImhhc2giOiJjZDUzYzI2ODNlIiwiaWF0IjoxNzE1OTIxMzU5fQ.bRYU2QJ7vethoJWg_Kb45sRP5uKiqYNOyqtQzbeVQdA"
+        },
+        {
+            "name": "dev",
+            "value": ""
+        },
+        {
+            "name": "admin-token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjNjNjJkYWI2Zjc3NjgzNDU2NTE4NTQiLCJlbWFpbCI6Inh0cmFzem9uZUBnbWFpbC5jb20iLCJoYXNoIjoiZjJjODdkYTkxYSIsImlhdCI6MTcxNTkyMjE1M30.CLCuWP9FJmB5oXKNRDrAabijBRGe2bEjzihIqmB1qNU"
+        },
+        {
+            "name": "courseId",
+            "value": "663eda5c3651fd8c4e5e32cf"
+        },
+        {
+            "name": "sectionId",
+            "value": "663eddbf3651fd8c4e5e3308"
+        },
+        {
+            "name": "lectureId",
+            "value": "663eddbf3651fd8c4e5e3309"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+import 'package:encrypt/encrypt.dart' as encrypt;
+
+class EncryptionUtil {
+  static final key = encrypt.Key.fromUtf8('your-32-length-key-here'); // 32 chars
+  static final iv = encrypt.IV.fromUtf8('your-16-length-iv-here'); // 16 chars
+
+  static String encrypt(String text) {
+    final encrypter = encrypt.Encrypter(encrypt.AES(key, mode: encrypt.AESMode.cbc));
+    return encrypter.encrypt(text, iv: iv).base64;
+  }
+
+  static String decrypt(String text) {
+    final encrypter = encrypt.Encrypter(encrypt.AES(key, mode: encrypt.AESMode.cbc));
+    return encrypter.decrypt(encrypt.Encrypted.from64(text), iv: iv);
+  }
+}

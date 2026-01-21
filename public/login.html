@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Login</title>
+		<style></style>
+		<script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+	</head>
+	<body>
+		<div id="app">
+			<h1>Login</h1>
+
+			<p>
+        <button @click="googleLogin">Login with Google</button>
+				<button @click="checkGoogleToken">Check Google Token</button>
+      </p>
+
+			<p>
+        <button @click="githubLogin">Login with Github</button>
+				<button @click="checkGithubToken">Check Github Token</button>
+      </p>
+		</div>
+
+		<script>
+			const { createApp, ref, onMounted } = Vue
+
+			createApp({
+				setup() {
+					async function googleLogin() {
+						location.href = '/api/auth/google'
+					}
+
+					async function checkGoogleToken() {
+						const params = new URLSearchParams(location.href.split('?')[1])
+						const res = await fetch(`/api/auth/check-google-token?accessToken=${params.get('accessToken')}`)
+						alert(res.ok ? 'valid token' : 'invalid token')
+					}
+
+					async function githubLogin() {
+						location.href = '/api/auth/github'
+					}
+
+					async function checkGithubToken() {
+						const params = new URLSearchParams(location.href.split('?')[1])
+						fetch(`/api/auth/check-github-token?accessToken=${params.get('accessToken')}`)
+					}
+
+					return { googleLogin, checkGoogleToken, githubLogin, checkGithubToken }
+				},
+			}).mount('#app')
+		</script>
+	</body>
+</html>

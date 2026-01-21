@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AES Encryption</title>
+  <style>
+    fieldset, p {
+      max-width: 700px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-weight: bold;
+      word-wrap: break-word;
+    }
+
+    .message {
+      color: green;
+    }
+
+    .encrypted {
+      color: red;
+    }
+
+    .decrypted {
+      color: blue;
+    }
+  </style>
+  <script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+
+<body>
+  <div id="app">
+    <h1>AES Encryption</h1>
+
+    <p>
+      <button @click="message = ''">Clear</button><br><br>
+      <textarea cols="40" rows="4" v-model="message"></textarea>
+    </p>
+
+    <p class="message">Message: {{message}}</p>
+
+    <fieldset>
+      <legend>Client Side</legend>
+      <p class="encrypted">Encrypted: {{encrypted}}</p>
+      <p class="decrypted">Decrypted: {{decrypted}}</p>
+      <div>
+        <p>
+          <button @click="encrypted = encrypt(message)">Encrypt</button>
+          <button @click="decrypted = decrypt(encrypted)">Decrypt</button>
+        </p>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Server Side</legend>
+      <p class="encrypted">Encrypted: {{serverEncrypted}}</p>
+      <p class="decrypted">Decrypted: {{serverDecrypted}}</p>
+      <div>
+        <p>
+          <button @click="serverEncrypt">Encrypt</button>
+          <button @click="serverDecrypt">Decrypt</button>
+        </p>
+      </div>
+    </fieldset>
+
+    <script type="module">
+      const { createApp, ref } = Vue
+
+      const key = CryptoJS.enc.Utf8.parse('-----your-32-length-key-here----');
+      const iv = CryptoJS.enc.Utf8.parse('---16-digit-iv--');
+
+      function encrypt(text) {
+        const encrypted = CryptoJS.AES.encrypt(text, key, {
+          iv: iv,
+          mode: CryptoJS.mode.CBC,
+          padding: CryptoJS.pad.Pkcs7
+        });
+        return encrypted.toString();
+      }
+
+      function decrypt(cipherText) {
+        const decrypted = CryptoJS.AES.decrypt(cipherText, key, {
+          iv: iv,
+          mode: CryptoJS.mode.CBC,
+          padding: CryptoJS.pad.Pkcs7
+        });
+        return decrypted.toString(CryptoJS.enc.Utf8);
+      }
+
+      createApp({
+        setup() {
+          const message = ref('All great😀😀')
+          const encrypted = ref('')
+          const decrypted = ref('')
+          const serverEncrypted = ref('')
+          const serverDecrypted = ref('')
+
+          async function serverEncrypt() {
+            const res = await fetch('/api/misc/aes/encrypt', {
+              method: 'POST',
+              headers: {'content-type': 'application/json'},
+              body: JSON.stringify({message: message.value})
+            })
+            if(!res.ok) {
+              return
+            }
+            const json = await res.json()
+            serverEncrypted.value = json.cipherText
+          }
+
+          async function serverDecrypt() {
+            const res = await fetch('/api/misc/aes/decrypt', {
+              method: 'POST',
+              headers: {'content-type': 'application/json'},
+              body: JSON.stringify({cipherText: serverEncrypted.value})
+            })
+            if(!res.ok) {
+              return
+            }
+            const json = await res.json()
+            serverDecrypted.value = json.message
+          }
+
+          return { message, encrypted, decrypted, serverEncrypted, serverDecrypted, serverEncrypt, serverDecrypt, encrypt, decrypt }
+        },
+      }).mount('#app')
+    </script>
+</body>
+
+</html>

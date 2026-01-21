@@ -1,0 +1,21 @@
+{
+  "workbench.colorCustomizations": {
+    "activityBar.background": "#0D3518",
+    "titleBar.activeBackground": "#124A21",
+    "titleBar.activeForeground": "#F5FDF7"
+  },
+  "cSpell.words": [
+    "apikey",
+    "arrayof",
+    "atleast",
+    "Bsnl",
+    "datetime",
+    "mongoid",
+    "Razorpay",
+    "resave",
+    "uploaders",
+    "xtraszone"
+  ],
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}
