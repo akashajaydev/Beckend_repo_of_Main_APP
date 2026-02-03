@@ -98,7 +98,7 @@ async function createOrder(payload: any) {
 	}
 
 	// 2. Fetch product & backup snapshot
-	const product = await Product.findOne({ root: productSlug })
+	const product = await Product.findOne({ id: productSlug })
 	if (!product) {
 		throw new Error('product not found')
 	}

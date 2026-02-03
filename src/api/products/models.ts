@@ -26,8 +26,9 @@ export interface IProductPricing {
 
 const ProductSchema = new Schema(
 	{
-		_id: {
-			type: Types.ObjectId,
+
+		id: {
+			type: String,
 			required: true,
 		},
 
@@ -57,7 +58,7 @@ const ProductSchema = new Schema(
 
 		photos: {
 			type: [String],
-			required: true,
+      default:[]
 		},
 	},
 	{ versionKey: false, timestamps: true }
@@ -66,7 +67,8 @@ const ProductSchema = new Schema(
 /* ----------------------------- INTERFACE ----------------------------- */
 
 export interface IProduct extends Document {
-	_id: Types.ObjectId
+	_id: Types.ObjectId,
+	id:string
 	label: string
 	parent: string
 	root: string

@@ -6,6 +6,7 @@ import cron from './src/utils/cron'
 import constants from './src/utils/constants'
 import colors from 'colors'
 import config from './src/utils/config'
+import scriptUploadProducts from './src/scripts/upload-products'
 
 const app = express()
 app.use(config.helmet)
@@ -37,6 +38,8 @@ app.listen(process.env.PORT, async () => {
 	const client = await config.mongooseConnection
 	constants.db = client.connection
 	console.log('INFO: '.green + 'Atlas connected!')
+	// scriptUploadProducts.execute()
+	
 })
 
 constants.firebaseAdmin = config.firebaseAdmin

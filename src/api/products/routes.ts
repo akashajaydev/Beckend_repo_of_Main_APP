@@ -6,14 +6,14 @@ const router = Router()
 
 // 🌍 GET /products
 router.get(
-	'/products',
+	'/',
 	validations.getProducts,
 	controllers.getProducts
 )
 
 // 🌍 GET /products/:id
 router.get(
-	'/products/:id',
+	'/:id',
 	validations.getProduct,
 	controllers.getProduct
 )

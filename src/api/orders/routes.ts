@@ -5,19 +5,19 @@ import controllers from './controllers'
 const router = Router()
 
 router.post(
-	'/orders',
+	'/',
 	validations.createOrder,
 	controllers.createOrder
 )
 
 router.put(
-	'/orders/:id/files',
+	'/:id/files',
 	validations.uploadFiles,
 	controllers.uploadFiles
 )
 
 router.post(
-	'/orders/payments/webhook',
+	'/payments/webhook',
 	controllers.paymentWebhook
 )
 
